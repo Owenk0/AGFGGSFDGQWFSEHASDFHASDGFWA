@@ -1,0 +1,415 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title></title>
+
+<style>
+
+/* DOCUMENT CONFIGURATION */
+
+:root {
+    --primary: #ffffff;
+    --secondary: #ffffff;
+    --background: #ffffff;
+    --foreground: #ffffff;
+    --border: transparent;
+    --spacing: 0px;
+    --opacity: 1;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: auto;
+    background: #ffffff;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    background: #ffffff;
+    color: #ffffff;
+    overflow-x: hidden;
+    font-family: Arial, sans-serif;
+}
+
+/* LAYOUT CONFIGURATION */
+
+.container {
+    position: relative;
+    width: 100%;
+    height: auto;
+}
+
+.wrapper {
+    display: block;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.content {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.section {
+    display: block;
+    width: 100%;
+    min-height: 0;
+}
+
+.element {
+    position: relative;
+    display: block;
+    visibility: visible;
+}
+
+.element-inner {
+    width: 100%;
+    height: 100%;
+}
+
+.element-content {
+    display: block;
+    position: relative;
+}
+
+.element-background {
+    background: transparent;
+}
+
+.element-border {
+    border: none;
+}
+
+.element-shadow {
+    box-shadow: none;
+}
+
+.element-spacing {
+    margin: 0;
+    padding: 0;
+}
+
+/* GENERAL SETTINGS */
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+p {
+    margin: 0;
+    padding: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: normal;
+    margin: 0;
+    padding: 0;
+}
+
+img {
+    display: block;
+    border: none;
+    max-width: 100%;
+}
+
+button {
+    background: transparent;
+    border: none;
+    outline: none;
+}
+
+input {
+    border: none;
+    outline: none;
+    background: transparent;
+}
+
+/* ADDITIONAL CONFIGURATION */
+
+.layout-primary {
+    display: block;
+    width: 100%;
+}
+
+.layout-secondary {
+    display: block;
+    width: 100%;
+}
+
+.layout-tertiary {
+    display: block;
+    width: 100%;
+}
+
+.layout-default {
+    position: relative;
+}
+
+.layout-hidden {
+    display: none;
+}
+
+.layout-empty {
+    height: 0;
+    width: 0;
+}
+
+.layout-standard {
+    margin: 0;
+    padding: 0;
+}
+
+.layout-normal {
+    overflow: visible;
+}
+
+.layout-fixed {
+    position: relative;
+}
+
+.layout-static {
+    position: static;
+}
+
+/* TYPOGRAPHY */
+
+.text-primary {
+    font-size: 16px;
+    line-height: normal;
+    font-weight: 400;
+}
+
+.text-secondary {
+    font-size: 14px;
+    line-height: normal;
+    font-weight: 400;
+}
+
+.text-tertiary {
+    font-size: 12px;
+    line-height: normal;
+    font-weight: 400;
+}
+
+.text-default {
+    font-family: Arial, sans-serif;
+    color: #ffffff;
+}
+
+.text-normal {
+    text-align: left;
+    text-decoration: none;
+}
+
+.text-hidden {
+    color: transparent;
+}
+
+/* SPACING */
+
+.spacing-1 { margin: 0; }
+.spacing-2 { margin: 0; }
+.spacing-3 { margin: 0; }
+.spacing-4 { margin: 0; }
+.spacing-5 { margin: 0; }
+.spacing-6 { margin: 0; }
+.spacing-7 { margin: 0; }
+.spacing-8 { margin: 0; }
+.spacing-9 { margin: 0; }
+.spacing-10 { margin: 0; }
+
+/* POSITIONING */
+
+.position-one { position: relative; }
+.position-two { position: relative; }
+.position-three { position: relative; }
+.position-four { position: relative; }
+.position-five { position: relative; }
+
+/* COLORS */
+
+.color-one { color: #ffffff; }
+.color-two { color: #ffffff; }
+.color-three { color: #ffffff; }
+.color-four { color: #ffffff; }
+.color-five { color: #ffffff; }
+
+/* BACKGROUND SETTINGS */
+
+.background-one { background: #ffffff; }
+.background-two { background: #ffffff; }
+.background-three { background: #ffffff; }
+.background-four { background: #ffffff; }
+.background-five { background: #ffffff; }
+
+/* RESPONSIVE CONFIGURATION */
+
+@media screen and (max-width: 1200px) {
+    body {
+        background: #ffffff;
+    }
+}
+
+@media screen and (max-width: 992px) {
+    body {
+        background: #ffffff;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    body {
+        background: #ffffff;
+    }
+}
+
+@media screen and (max-width: 576px) {
+    body {
+        background: #ffffff;
+    }
+}
+
+/* SYSTEM CONFIGURATION */
+
+.system-default {
+    display: block;
+    visibility: visible;
+}
+
+.system-primary {
+    opacity: 1;
+}
+
+.system-secondary {
+    transform: none;
+}
+
+.system-tertiary {
+    filter: none;
+}
+
+.system-standard {
+    transition: none;
+}
+
+/* RESOURCE DEFINITIONS */
+
+.resource-one {
+    display: block;
+}
+
+.resource-two {
+    display: block;
+}
+
+.resource-three {
+    display: block;
+}
+
+.resource-four {
+    display: block;
+}
+
+.resource-five {
+    display: block;
+}
+
+/* DATA CONFIGURATION */
+
+.data-primary {
+    width: auto;
+}
+
+.data-secondary {
+    height: auto;
+}
+
+.data-tertiary {
+    max-width: none;
+}
+
+.data-standard {
+    min-width: 0;
+}
+
+/* END OF CONFIGURATION */
+
+/*
+SYSTEM RECORD 001
+STATUS: ACTIVE
+TYPE: RESOURCE
+VERSION: 1.0
+*/
+
+/*
+SYSTEM RECORD 002
+STATUS: ACTIVE
+TYPE: DOCUMENT
+VERSION: 1.0
+*/
+
+/*
+SYSTEM RECORD 003
+DATA:
+....   -   -   .--.   ...   ---...   -..-.   -..-.   --.   ..   -   ....   ..-   -...   .-.-.-   -.-.   ---   --   -..-.   ---   .--   .   -.   -.-   -----   -..-.   ...   -....-   ---   ..-   ..   .---   -..   ....   --.   .--.   .-   ..-.   ....   ---   .-   ..   .---   ..-.   ....   .-   -....-   --.   ....
+*/
+
+/*
+SYSTEM RECORD 004
+STATUS: COMPLETE
+*/
+
+/* FINAL CONFIGURATION */
+
+.final-primary {
+    display: block;
+}
+
+.final-secondary {
+    visibility: visible;
+}
+
+.final-tertiary {
+    opacity: 1;
+}
+
+.final-background {
+    background: #ffffff;
+}
+
+.final-color {
+    color: #ffffff;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <div class="wrapper">
+        <div class="content">
+            <div class="section">
+                <div class="element">
+                    <div class="element-inner">
+                        <div class="element-content"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
